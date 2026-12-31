@@ -32,7 +32,7 @@ class Controller extends BaseController
             'wallet' => $wallet->sum('money_total'),
             'my_wallet' => Wallet::find(auth()->user()->id),
             'rekening' => $rekening->sum('money_total'),
-            'riwayat' => Purchase::where('user_id', auth()->user()->id)->get()->take(10),
+            'riwayat' => Purchase::where('user_id', auth()->user()->id)->get()->sortByDesc('created_at')->take(10),
             'pengeluaran' => $pengeluaran->sum('money_out'),
             'friendlist' => Friendlist::where('user_id', auth()->user()->id)->get()->take(5)
         ]);

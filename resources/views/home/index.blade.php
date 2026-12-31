@@ -111,7 +111,7 @@
                                         <td>{{ $riwayat->item_name }}</td>
                                         <td>{{ $riwayat->item_qty }}</td>
                                         <td class="saldo">{{ $riwayat->item_total }}</td>
-                                        <td class="{{ $riwayat->money_out ? 'text-red-500' : '' }}">
+                                        <td class="{{ $riwayat->money_out ? 'text-red-500' : 'text-green-500' }}">
                                             {{ $riwayat->money_in ? 'Uang Masuk' : 'Uang Keluar' }}</td>
                                         <td>{{ $riwayat->created_at->translatedFormat('d F, Y') }}</td>
                                     </tr>

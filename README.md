@@ -1,66 +1,286 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# MyWallet
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+> Aplikasi pencatatan keuangan pribadi untuk mengelola dompet, rekening, pemasukan, pengeluaran, dan riwayat transaksi dalam satu dashboard.
 
-## About Laravel
+[![Laravel](https://img.shields.io/badge/Laravel-10.x-red)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4)](https://www.php.net)
+[![License](https://img.shields.io/badge/License-MIT-green)](composer.json)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Overview
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+MyWallet merupakan aplikasi web berbasis Laravel yang membantu pengguna mencatat dan memantau kondisi keuangan pribadi. Pengguna dapat mengelola saldo dompet dan beberapa rekening, mencatat transaksi pemasukan/pengeluaran, melihat riwayat transaksi, serta memantau ringkasan keuangan melalui dashboard dan grafik.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Aplikasi juga menyediakan fitur sosial terbatas berupa pencarian pengguna, permintaan pertemanan, penerimaan/penolakan notifikasi, serta halaman profil pengguna.
 
-## Learning Laravel
+## Preview
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+<!-- Tambahkan screenshot aplikasi di folder docs/images/ lalu tampilkan di sini. -->
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+Belum tersedia.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+**Live Demo:** Belum tersedia.
 
-## Laravel Sponsors
+## Features
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+- Registrasi, login, dan logout pengguna
+- Dashboard ringkasan total saldo, saldo dompet, saldo rekening, pengeluaran, dan transaksi terbaru
+- Grafik pemasukan dan pengeluaran bulanan
+- Manajemen saldo dompet
+- Manajemen rekening beserta nomor rekening dan saldo
+- Pencatatan transaksi pemasukan dan pengeluaran
+- Edit dan hapus transaksi beserta penyesuaian saldo terkait
+- Riwayat transaksi dengan pagination
+- Pencarian pengguna berdasarkan username dan ID pengguna
+- Permintaan pertemanan serta penerimaan atau penolakan melalui notifikasi
+- Daftar pertemanan
+- Profil pengguna, foto profil, nama, username, email, dan nomor telepon
+- Status online/offline pengguna
+- SweetAlert untuk feedback aksi aplikasi
 
-### Premium Partners
+## Tech Stack
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+**Frontend:**
 
-## Contributing
+- Blade Templates
+- HTML, CSS, dan JavaScript
+- Tailwind CSS (CDN)
+- jQuery
+- Chart.js
+- SweetAlert2
+- Select2
+- Boxicons
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+**Backend:**
 
-## Code of Conduct
+- PHP 8.1+
+- Laravel 10
+- Laravel Sanctum
+- Eloquent ORM
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+**Database:**
 
-## Security Vulnerabilities
+- MySQL (default pada `.env.example`)
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**Tools:**
+
+- Composer
+- NPM
+- Vite
+- Laravel Pint
+- PHPUnit
+- Laravel Clockwork
+
+## Getting Started
+
+### Prerequisites
+
+- PHP 8.1 atau lebih baru
+- Composer
+- Node.js dan NPM
+- MySQL
+- Ekstensi PHP yang dibutuhkan Laravel, seperti BCMath, Ctype, Fileinfo, JSON, Mbstring, OpenSSL, PDO, Tokenizer, dan XML
+
+### Installation
+
+1. Clone repository.
+
+    ```bash
+    git clone <repository-url> my-wallet
+    cd my-wallet
+    ```
+
+2. Install dependency PHP.
+
+    ```bash
+    composer install
+    ```
+
+3. Install dependency frontend.
+
+    ```bash
+    npm install
+    ```
+
+4. Buat file environment.
+
+    ```bash
+    cp .env.example .env
+    ```
+
+    Untuk Windows Command Prompt:
+
+    ```bat
+    copy .env.example .env
+    ```
+
+5. Generate application key.
+
+    ```bash
+    php artisan key:generate
+    ```
+
+6. Buat database MySQL, misalnya `my_wallet`, lalu sesuaikan konfigurasi database pada `.env`.
+
+    ```env
+    DB_CONNECTION=mysql
+    DB_HOST=127.0.0.1
+    DB_PORT=3306
+    DB_DATABASE=my_wallet
+    DB_USERNAME=root
+    DB_PASSWORD=
+    ```
+
+7. Jalankan migration.
+
+    ```bash
+    php artisan migrate
+    ```
+
+8. Buat symbolic link untuk file yang diunggah.
+
+    ```bash
+    php artisan storage:link
+    ```
+
+9. Jalankan asset bundler.
+
+    Untuk development:
+
+    ```bash
+    npm run dev
+    ```
+
+    Untuk production build:
+
+    ```bash
+    npm run build
+    ```
+
+10. Jalankan aplikasi Laravel.
+
+    ```bash
+    php artisan serve
+    ```
+
+    Aplikasi dapat diakses melalui `http://127.0.0.1:8000`.
+
+## Environment Variables
+
+| Variable | Description | Required |
+| --- | --- | --- |
+| `APP_NAME` | Nama aplikasi | Yes |
+| `APP_ENV` | Environment aplikasi, misalnya `local` atau `production` | Yes |
+| `APP_KEY` | Encryption key aplikasi | Yes |
+| `APP_DEBUG` | Menampilkan detail error saat development | Yes |
+| `APP_URL` | URL utama aplikasi | Yes |
+| `DB_CONNECTION` | Driver database, default `mysql` | Yes |
+| `DB_HOST` | Host database | Yes |
+| `DB_PORT` | Port database | Yes |
+| `DB_DATABASE` | Nama database | Yes |
+| `DB_USERNAME` | Username database | Yes |
+| `DB_PASSWORD` | Password database | Sesuaikan |
+| `SESSION_DRIVER` | Penyimpanan sesi, default `file` | Yes |
+| `CACHE_DRIVER` | Penyimpanan cache, default `file` | Yes |
+| `QUEUE_CONNECTION` | Koneksi queue, default `sync` | Yes |
+
+## Project Structure
+
+```text
+my-wallet/
+├── app/
+│   ├── Http/Controllers/   # Controller autentikasi, dashboard, transaksi, dan fitur pengguna
+│   └── Models/             # Model Eloquent
+├── bootstrap/
+├── config/
+├── database/
+│   ├── migrations/         # Skema tabel aplikasi
+│   └── seeders/
+├── public/                 # Asset publik, gambar, CSS, dan JavaScript
+├── resources/
+│   ├── js/
+│   ├── css/
+│   └── views/              # Blade templates
+├── routes/
+│   └── web.php             # Route web aplikasi
+├── tests/
+├── .env.example
+├── composer.json
+├── package.json
+└── README.md
+```
+
+## API Documentation
+
+Aplikasi saat ini memiliki satu route JSON internal untuk data grafik dashboard:
+
+### Monthly Wallet Activity
+
+```http
+GET /api/wallet
+```
+
+Endpoint ini mengembalikan total `money_out` dan `money_in` dari transaksi pengguna yang sedang login, dikelompokkan berdasarkan bulan Januari sampai Desember.
+
+Contoh struktur respons:
+
+```json
+{
+  "money_out": [[0], [0]],
+  "money_in": [[0], [0]]
+}
+```
+
+> Perlu diperhatikan bahwa endpoint tersebut saat ini tidak dilindungi middleware autentikasi dan aksesnya perlu ditinjau sebelum digunakan sebagai API publik.
+
+## Database
+
+Migration utama membentuk tabel berikut:
+
+- `users` - data akun, profil, ID pengguna, level, foto, dan status online
+- `wallets` - saldo dompet milik pengguna
+- `rekenings` - rekening pengguna beserta bank, nomor, dan saldo
+- `purchases` - riwayat transaksi pemasukan/pengeluaran
+- `friendlists` - hubungan pertemanan antar pengguna
+- `notifications` - permintaan dan status pertemanan
+- `reminders` - tabel scaffold untuk pengingat; fitur belum diimplementasikan
+
+Relasi utama:
+
+- Satu pengguna dapat memiliki banyak dompet, rekening, transaksi, pertemanan, dan notifikasi.
+- Setiap transaksi dapat dikaitkan dengan dompet atau rekening.
+- Notifikasi pertemanan dapat menghasilkan dua data relasi pertemanan.
+
+## Testing
+
+Jalankan test dengan PHPUnit:
+
+```bash
+php artisan test
+```
+
+Atau:
+
+```bash
+vendor/bin/phpunit
+```
+
+## Future Improvements
+
+- Menyelesaikan dan mengintegrasikan fitur reminder
+- Menambah authorization dan policy untuk data pengguna
+- Melindungi endpoint `/api/wallet` dengan autentikasi
+- Menambahkan foreign key constraint yang lengkap pada migration
+- Membuat unit dan feature test yang mencakup transaksi serta autentikasi
+- Memperbaiki konsistensi validasi dan penanganan saldo
+- Menambahkan screenshot aplikasi dan live demo
+- Memindahkan dependency CDN ke package manager bila diperlukan
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Proyek ini menggunakan lisensi MIT sebagaimana ditetapkan pada [composer.json](composer.json).
+
+## Author
+
+**Muhammad Ega Dermawan**
+
+- Portfolio: [mhdegadermawan.vercel.app](https://mhdegadermawan.vercel.app/)
